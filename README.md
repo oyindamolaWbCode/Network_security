@@ -1,4 +1,4 @@
-<img width="1366" height="720" alt="http-follow" src="https://github.com/user-attachments/assets/6ae8674c-fc7d-4285-9360-7b1bc00844c3" /><img width="1366" height="720" alt="domain-profile-rule" src="https://github.com/user-attachments/assets/8acaca2e-4963-4c6b-b69e-ddc1c7f555c4" />Network Security Basics 
+Network Security Basics 
 
  Overview
 
